@@ -9,4 +9,4 @@
 - Published 20 resources across 5 sections: Evaluation runners; Professional work; Software and research tasks; Judges and uncertainty; Tracing and regression tests.
 - Added a starting example, selection criteria and a process for reporting corrections.
 
-Dipankar Sarkar — project direction. AI-assisted research and editing.
+[Dipankar Sarkar](https://github.com/dipankar) — project direction. AI-assisted research and editing.
