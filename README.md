@@ -49,6 +49,8 @@ An assistant can write a convincing confirmation without changing the order. Pic
 - [DeepEval](https://github.com/confident-ai/deepeval) - Turn example failures into repeatable checks with explicit evaluation metrics.
 - [MLflow](https://github.com/mlflow/mlflow) - Connect evaluation results to experiment runs and compare traces across versions.
 
+**Try an evaluation.** In [The Data Merchants, Chapter 9](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools), a policy gets nine of twelve invoice decisions right. [Reproduce the result in RL-studio](https://github.com/ipto-ai/RL-studio#reproduce-the-book-experiment). Pick a grader above and ask how it would distinguish paying twice from paying late.
+
 ## Related lists
 
 [RL Environments](https://github.com/ipto-ai/awesome-rl-environments#readme) · [Human Feedback](https://github.com/ipto-ai/awesome-human-feedback#readme) · [AI Data Provenance](https://github.com/ipto-ai/awesome-ai-data-provenance#readme)
