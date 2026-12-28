@@ -46,6 +46,7 @@ An assistant can write a convincing confirmation without changing the order. Pic
 ## Tracing and regression tests
 
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Inspect agent traces to locate the first tool call that sent a task off course.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Rerun fixed-rule checks on the recorded trace of a failure you fixed, and fail CI if a later change brings it back.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Turn example failures into repeatable checks with explicit evaluation metrics.
 - [MLflow](https://github.com/mlflow/mlflow) - Connect evaluation results to experiment runs and compare traces across versions.
 
