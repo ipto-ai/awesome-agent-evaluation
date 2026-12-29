@@ -49,6 +49,7 @@ An assistant can write a convincing confirmation without changing the order. Pic
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Rerun fixed-rule checks on the recorded trace of a failure you fixed, and fail CI if a later change brings it back.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Turn example failures into repeatable checks with explicit evaluation metrics.
 - [MLflow](https://github.com/mlflow/mlflow) - Connect evaluation results to experiment runs and compare traces across versions.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare step-level observations from repeated n8n missions and inspect the receipts for the model calls.
 
 **Try an evaluation.** In [The Data Merchants, Chapter 9](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools), a policy gets nine of twelve invoice decisions right. [Reproduce the result in RL-studio](https://github.com/ipto-ai/RL-studio#reproduce-the-book-experiment). Pick a grader above and ask how it would distinguish paying twice from paying late.
 
