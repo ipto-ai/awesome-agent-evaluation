@@ -48,6 +48,7 @@ An assistant can write a convincing confirmation without changing the order. Pic
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Inspect agent traces to locate the first tool call that sent a task off course.
 - [agentest](https://github.com/srpadmanabhuni/agentest) - Rerun fixed-rule checks on the recorded trace of a failure you fixed, and fail CI if a later change brings it back.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Turn example failures into repeatable checks with explicit evaluation metrics.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) - Compare models for one feature of a TypeScript app on an answer key a person confirmed, before switching the live model.
 - [MLflow](https://github.com/mlflow/mlflow) - Connect evaluation results to experiment runs and compare traces across versions.
 
 **Try an evaluation.** In [The Data Merchants, Chapter 9](https://github.com/ipto-ai/the-data-merchants#try-chapter-9-with-the-tools), a policy gets nine of twelve invoice decisions right. [Reproduce the result in RL-studio](https://github.com/ipto-ai/RL-studio#reproduce-the-book-experiment). Pick a grader above and ask how it would distinguish paying twice from paying late.
